@@ -2,7 +2,7 @@ import AppKit
 
 enum MediaKey: Int32 {
     case volumeUp = 0, volumeDown = 1, brightnessUp = 2, brightnessDown = 3, mute = 7
-    case next = 17, previous = 18, keyboardLightUp = 21, keyboardLightDown = 22
+    case playPause = 16, next = 17, previous = 18, keyboardLightUp = 21, keyboardLightDown = 22
 }
 
 /// Presses a media key the way the keyboard does, so macOS shows its own indicator.

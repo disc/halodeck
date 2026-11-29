@@ -4,7 +4,7 @@ import Observation
 import SwiftUI
 
 enum CornerKind: String, CaseIterable, Identifiable {
-    case mute, muteMicrophone
+    case mute, muteMicrophone, playPause
     case missionControl, appExpose, showDesktop, showApps, lockScreen
     case keyCombo, openApp, openLink, runShortcut
     case nothing
@@ -15,6 +15,7 @@ enum CornerKind: String, CaseIterable, Identifiable {
         case .nothing: "Nothing"
         case .mute: "Mute sound"
         case .muteMicrophone: "Mute microphone"
+        case .playPause: "Play / pause"
         case .keyCombo: "Key combination"
         case .openApp: "Open app"
         case .openLink: "Open link"
@@ -32,6 +33,7 @@ enum CornerKind: String, CaseIterable, Identifiable {
         case .nothing: self = .nothing
         case .mute: self = .mute
         case .muteMicrophone: self = .muteMicrophone
+        case .playPause: self = .playPause
         case .keyCombo: self = .keyCombo
         case .openApp: self = .openApp
         case .openLink: self = .openLink
@@ -49,6 +51,7 @@ enum CornerKind: String, CaseIterable, Identifiable {
         case .nothing: .nothing
         case .mute: .mute
         case .muteMicrophone: .muteMicrophone
+        case .playPause: .playPause
         case .keyCombo: .keyCombo(.unset)   // the row asks you to record the keys
         case .openApp: .openApp(path: "")
         case .openLink: .openLink(url: "")
@@ -230,6 +233,8 @@ struct CornersSection: View {
             Text("System indicator").foregroundStyle(.secondary)
         case .muteMicrophone:
             Text("On-screen indicator").foregroundStyle(.secondary)
+        case .playPause:
+            Text("Like the keyboard's play key").foregroundStyle(.secondary)
         case .missionControl:
             Text("All open windows").foregroundStyle(.secondary)
         case .appExpose:

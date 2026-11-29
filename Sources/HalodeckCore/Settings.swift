@@ -90,6 +90,7 @@ public enum CornerAction: Codable, Equatable, Hashable, Sendable {
     case nothing
     case mute
     case muteMicrophone
+    case playPause
     case keyCombo(KeyCombo)
     case openApp(path: String)
     case openLink(url: String)
