@@ -2,5 +2,5 @@
 /// Info.plist gives none. It must equal `MARKETING_VERSION` in `version.env`; a test fails when the
 /// two differ, so a release bumps both.
 public enum HalodeckVersion {
-    public static let marketing = "0.1.0"
+    public static let marketing = "0.1.1"
 }
