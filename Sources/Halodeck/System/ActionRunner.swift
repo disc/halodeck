@@ -28,6 +28,9 @@ struct ActionRunner: CornerActionRunning {
             } else {
                 hud.show(symbol: "mic.badge.xmark", text: "Can't mute this microphone")
             }
+        case .playPause:
+            MediaKeys.press(.playPause, fine: false)
+            notch(action, "Play / pause")
         case let .keyCombo(combo):
             KeyPress.post(keyCode: combo.keyCode, flags: CGEventFlags(rawValue: combo.modifiers))
             notch(action, combo.displayString)

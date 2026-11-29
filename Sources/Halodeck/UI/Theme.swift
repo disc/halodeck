@@ -24,6 +24,7 @@ enum Theme {
         case .nothing: "plus"
         case .mute: "speaker.slash.fill"
         case .muteMicrophone: "mic.slash.fill"
+        case .playPause: "playpause.fill"
         case .keyCombo: "command"
         case .openApp: "app.fill"
         case .openLink: "link"
